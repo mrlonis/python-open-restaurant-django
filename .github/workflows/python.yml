@@ -7,8 +7,8 @@ on:
     branches: ['main']
 
 env:
-  PYTHON_VERSION: '3.14.3'
-  POETRY_VERSION: '2.3.2'
+  PYTHON_VERSION: '3.15.2'
+  POETRY_VERSION: '2.5.3'
   LINT_PATHS: >
     api
     project
@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-latest
     services:
       postgresql:
-        image: postgres:14
+        image: postgres:19
         env:
           POSTGRES_USER: postgres
           POSTGRES_PASSWORD: 123456
