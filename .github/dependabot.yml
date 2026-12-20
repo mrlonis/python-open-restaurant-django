@@ -9,8 +9,28 @@ updates:
     directory: '/'
     schedule:
       interval: 'daily'
-    open-pull-requests-limit: 5
   - package-ecosystem: 'pip'
+    directory: '/'
+    schedule:
+      interval: 'daily'
+    allow:
+      - dependency-type: 'all'
+    open-pull-requests-limit: 5
+    groups:
+      safe-version-updates:
+        applies-to: version-updates
+        update-types:
+          - 'patch'
+          - 'minor'
+      safe-security-updates:
+        applies-to: security-updates
+        update-types:
+          - 'patch'
+          - 'minor'
+    ignore:
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']
+  - package-ecosystem: 'pre-commit'
     directory: '/'
     schedule:
       interval: 'daily'
