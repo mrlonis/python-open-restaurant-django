@@ -42,6 +42,9 @@ updates:
         update-types:
           - 'patch'
           - 'minor'
+    ignore:
+      - dependency-name: '*'
+        update-types: ['version-update:semver-major']
   - package-ecosystem: 'gitsubmodule'
     directory: '/'
     schedule:
