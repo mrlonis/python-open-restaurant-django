@@ -118,14 +118,14 @@ files = [
 
 [[package]]
 name = "configupdater"
-version = "4.2"
+version = "4.3"
 description = "Parser like ConfigParser but for updating configuration files"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "configupdater-4.2-py3-none-any.whl", hash = "sha256:20d8803f61bee61bee7120450ce21f57a7536ae3ce10e773f427191c09cd88e4"},
-    {file = "configupdater-4.2.tar.gz", hash = "sha256:b1ae72b09870365a00fc89068d233404ead65b9cf90b75ea2198408fe24b4a76"},
+    {file = "configupdater-4.3-py3-none-any.whl", hash = "sha256:a1e0aa7703844a48cfb3d22c11f4ad5350ce2f113b91a35ff105340dcfd6b09a"},
+    {file = "configupdater-4.3.tar.gz", hash = "sha256:8adca5924f1f26c74ae39ab99edd36fa69157daab696de21f4ef3ac08bfb7bbd"},
 ]
 
 [[package]]
